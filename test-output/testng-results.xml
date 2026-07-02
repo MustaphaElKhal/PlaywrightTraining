@@ -2,48 +2,48 @@
 <testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-02T12:04:43 CEST" name="TestNG" finished-at="2026-07-02T12:05:07 CEST" duration-ms="24248">
+  <suite started-at="2026-07-02T15:16:24 CEST" name="TestNG" finished-at="2026-07-02T15:17:11 CEST" duration-ms="47411">
     <groups>
     </groups>
-    <test started-at="2026-07-02T12:04:43 CEST" name="Open Cart Login Page Test" finished-at="2026-07-02T12:05:06 CEST" duration-ms="23171">
+    <test started-at="2026-07-02T15:16:24 CEST" name="Open Cart Login Page Test" finished-at="2026-07-02T15:17:06 CEST" duration-ms="42484">
       <class name="org.trainingPlaywright.tests.LoginPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:04:43 CEST" name="setup" finished-at="2026-07-02T12:04:57 CEST" duration-ms="14539" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@57576994]" started-at="2026-07-02T15:16:24 CEST" name="setup" finished-at="2026-07-02T15:16:52 CEST" duration-ms="28789" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="loginPageNavigationTest()[pri:1, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:04:57 CEST" name="loginPageNavigationTest" finished-at="2026-07-02T12:05:01 CEST" duration-ms="4079" status="PASS">
+        <test-method signature="loginPageNavigationTest()[pri:1, instance:org.trainingPlaywright.tests.LoginPageTest@57576994]" started-at="2026-07-02T15:16:53 CEST" name="loginPageNavigationTest" finished-at="2026-07-02T15:16:58 CEST" duration-ms="4875" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageNavigationTest -->
-        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:01 CEST" name="forgotPwdLinkExistTest" finished-at="2026-07-02T12:05:01 CEST" duration-ms="138" status="PASS">
+        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:org.trainingPlaywright.tests.LoginPageTest@57576994]" started-at="2026-07-02T15:17:00 CEST" name="forgotPwdLinkExistTest" finished-at="2026-07-02T15:17:01 CEST" duration-ms="364" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- forgotPwdLinkExistTest -->
-        <test-method signature="appLoginTest()[pri:3, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:01 CEST" name="appLoginTest" finished-at="2026-07-02T12:05:05 CEST" duration-ms="3582" status="PASS">
+        <test-method signature="appLoginTest()[pri:3, instance:org.trainingPlaywright.tests.LoginPageTest@57576994]" started-at="2026-07-02T15:17:01 CEST" name="appLoginTest" finished-at="2026-07-02T15:17:05 CEST" duration-ms="3735" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- appLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:05 CEST" name="tearDown" finished-at="2026-07-02T12:05:06 CEST" duration-ms="752" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@57576994]" started-at="2026-07-02T15:17:05 CEST" name="tearDown" finished-at="2026-07-02T15:17:06 CEST" duration-ms="973" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- org.trainingPlaywright.tests.LoginPageTest -->
     </test> <!-- Open Cart Login Page Test -->
-    <test started-at="2026-07-02T12:04:43 CEST" name="Open Cart Home Page Test" finished-at="2026-07-02T12:05:07 CEST" duration-ms="24248">
+    <test started-at="2026-07-02T15:16:24 CEST" name="Open Cart Home Page Test" finished-at="2026-07-02T15:17:11 CEST" duration-ms="47411">
       <class name="org.trainingPlaywright.tests.HomePageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:43 CEST" name="setup" finished-at="2026-07-02T12:04:57 CEST" duration-ms="14539" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:16:24 CEST" name="setup" finished-at="2026-07-02T15:16:52 CEST" duration-ms="28788" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="homePageTitleTest()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="homePageTitleTest" finished-at="2026-07-02T12:04:57 CEST" duration-ms="62" status="PASS">
+        <test-method signature="homePageTitleTest()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:16:53 CEST" name="homePageTitleTest" finished-at="2026-07-02T15:16:54 CEST" duration-ms="960" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- homePageTitleTest -->
-        <test-method signature="homePageTitleTestURL()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="homePageTitleTestURL" finished-at="2026-07-02T12:04:57 CEST" duration-ms="3" status="PASS">
+        <test-method signature="homePageTitleTestURL()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:16:59 CEST" name="homePageTitleTestURL" finished-at="2026-07-02T15:17:00 CEST" duration-ms="1739" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- homePageTitleTestURL -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:01 CEST" duration-ms="3838" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:17:01 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T15:17:04 CEST" duration-ms="2878" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -54,7 +54,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:01 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:04 CEST" duration-ms="2778" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:17:05 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T15:17:07 CEST" duration-ms="2464" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -65,7 +65,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:04 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:06 CEST" duration-ms="2481" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:17:08 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T15:17:10 CEST" duration-ms="2544" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -76,7 +76,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:06 CEST" name="tearDown" finished-at="2026-07-02T12:05:07 CEST" duration-ms="463" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@13b3d178]" started-at="2026-07-02T15:17:10 CEST" name="tearDown" finished-at="2026-07-02T15:17:11 CEST" duration-ms="613" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

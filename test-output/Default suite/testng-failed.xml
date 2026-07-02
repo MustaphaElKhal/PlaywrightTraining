@@ -5,11 +5,9 @@
     <classes>
       <class name="org.trainingPlaywright.tests.HomePageTest">
         <methods>
-          <include name="homePageTitleTest"/>
           <include name="setup"/>
-          <include name="homePageTitleTestURL"/>
-          <include name="searchTest"/>
           <include name="tearDown"/>
+          <include name="searchTest" invocation-numbers="0 1 2"/>
         </methods>
       </class> <!-- org.trainingPlaywright.tests.HomePageTest -->
     </classes>
