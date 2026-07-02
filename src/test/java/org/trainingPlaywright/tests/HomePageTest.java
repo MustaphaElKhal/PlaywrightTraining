@@ -1,45 +1,41 @@
 package org.trainingPlaywright.tests;
 
 import org.testng.Assert;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
+import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
-import org.trainingPlaywright.factory.PlaywrightFactory;
-import org.trainingPlaywright.pages.HomePage;
+import org.trainingPlaywright.base.BaseTest;
+import org.trainingPlaywright.constants.AppConstants;
 
-import com.microsoft.playwright.Page;
-
-
-public class HomePageTest {
-	PlaywrightFactory pf;
-	Page page;
-	HomePage homePage;
+public class HomePageTest extends BaseTest {
 	
-	@BeforeTest
-	public void setup() {
-		pf = new PlaywrightFactory();
-		page = pf.initBrowser("chromium");
-		homePage = new HomePage(page);
+	@DataProvider
+	public Object[][] getProductData() {
+		return new Object[][] {
+			{"MacBook"},
+			{"IMac"},
+			{"Samsung"}
+		};
 	}
 	
 	@Test
 	public void homePageTitleTest() {
 		String actualTitle = homePage.getHomePage();
 		System.out.println(actualTitle);
-		Assert.assertEquals(actualTitle, "Your Store");
+		Assert.assertEquals(actualTitle, AppConstants.HOME_PAGE_TITLE);
 	}
 	
 	@Test
 	public void homePageTitleTestURL() {
 		String actualTitleURL = homePage.getHomePageURL();
 		System.out.println(actualTitleURL);
-		Assert.assertEquals(actualTitleURL, "https://naveenautomationlabs.com/opencart/");
+		Assert.assertEquals(actualTitleURL, prop.getProperty("url").trim());
 	}
 	
-	@AfterTest
-	public void tearDown() {
-		page.context().browser().close();
+	@Test(dataProvider = "getProductData")
+	public void searchTest(String productName) {
+		String actualSearchHeader = homePage.doSearch(productName);
+		System.out.println(actualSearchHeader);
+		Assert.assertEquals(actualSearchHeader, "Search - "+productName);
 	}
-	
 }
 

@@ -1,25 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-30T16:07:18 CEST" name="Default suite" finished-at="2026-06-30T16:07:37 CEST" duration-ms="18677">
+  <suite started-at="2026-07-02T12:04:43 CEST" name="TestNG" finished-at="2026-07-02T12:05:07 CEST" duration-ms="24248">
     <groups>
     </groups>
-    <test started-at="2026-06-30T16:07:18 CEST" name="Default test" finished-at="2026-06-30T16:07:37 CEST" duration-ms="18677">
-      <class name="org.trainingPlaywright.tests.HomePageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2ef3eef9]" started-at="2026-06-30T16:07:18 CEST" name="setup" finished-at="2026-06-30T16:07:36 CEST" duration-ms="17951" status="PASS">
+    <test started-at="2026-07-02T12:04:43 CEST" name="Open Cart Login Page Test" finished-at="2026-07-02T12:05:06 CEST" duration-ms="23171">
+      <class name="org.trainingPlaywright.tests.LoginPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:04:43 CEST" name="setup" finished-at="2026-07-02T12:04:57 CEST" duration-ms="14539" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="homePageTitleTest()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2ef3eef9]" started-at="2026-06-30T16:07:36 CEST" name="homePageTitleTest" finished-at="2026-06-30T16:07:37 CEST" duration-ms="55" status="PASS">
+        <test-method signature="loginPageNavigationTest()[pri:1, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:04:57 CEST" name="loginPageNavigationTest" finished-at="2026-07-02T12:05:01 CEST" duration-ms="4079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageNavigationTest -->
+        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:01 CEST" name="forgotPwdLinkExistTest" finished-at="2026-07-02T12:05:01 CEST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPwdLinkExistTest -->
+        <test-method signature="appLoginTest()[pri:3, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:01 CEST" name="appLoginTest" finished-at="2026-07-02T12:05:05 CEST" duration-ms="3582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.LoginPageTest@4f6ee6e4]" started-at="2026-07-02T12:05:05 CEST" name="tearDown" finished-at="2026-07-02T12:05:06 CEST" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.trainingPlaywright.tests.LoginPageTest -->
+    </test> <!-- Open Cart Login Page Test -->
+    <test started-at="2026-07-02T12:04:43 CEST" name="Open Cart Home Page Test" finished-at="2026-07-02T12:05:07 CEST" duration-ms="24248">
+      <class name="org.trainingPlaywright.tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:43 CEST" name="setup" finished-at="2026-07-02T12:04:57 CEST" duration-ms="14539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="homePageTitleTest()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="homePageTitleTest" finished-at="2026-07-02T12:04:57 CEST" duration-ms="62" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- homePageTitleTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2ef3eef9]" started-at="2026-06-30T16:07:37 CEST" name="tearDown" finished-at="2026-06-30T16:07:37 CEST" duration-ms="629" status="PASS">
+        <test-method signature="homePageTitleTestURL()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="homePageTitleTestURL" finished-at="2026-07-02T12:04:57 CEST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleTestURL -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:04:57 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:01 CEST" duration-ms="3838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MacBook]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:01 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:04 CEST" duration-ms="2778" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[IMac]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:04 CEST" name="searchTest" data-provider="getProductData" finished-at="2026-07-02T12:05:06 CEST" duration-ms="2481" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Samsung]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:org.trainingPlaywright.tests.HomePageTest@2c767a52]" started-at="2026-07-02T12:05:06 CEST" name="tearDown" finished-at="2026-07-02T12:05:07 CEST" duration-ms="463" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- org.trainingPlaywright.tests.HomePageTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Open Cart Home Page Test -->
+  </suite> <!-- TestNG -->
 </testng-results>

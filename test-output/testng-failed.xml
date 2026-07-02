@@ -6,8 +6,10 @@
       <class name="org.trainingPlaywright.tests.HomePageTest">
         <methods>
           <include name="homePageTitleTest"/>
-          <include name="tearDown"/>
           <include name="setup"/>
+          <include name="homePageTitleTestURL"/>
+          <include name="searchTest"/>
+          <include name="tearDown"/>
         </methods>
       </class> <!-- org.trainingPlaywright.tests.HomePageTest -->
     </classes>

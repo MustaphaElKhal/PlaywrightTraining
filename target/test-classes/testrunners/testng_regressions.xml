@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestNG" thread-count = "2" parallel ="tests" verbose="4">
+    
+    <test name="Open Cart Home Page Test">
+        <classes>
+            <class name="org.trainingPlaywright.tests.HomePageTest"/>
+        </classes>
+    </test>
+
+    <test name="Open Cart Login Page Test">
+        <classes>
+            <class name="org.trainingPlaywright.tests.LoginPageTest"/>
+        </classes>
+    </test>    
+
+</suite>
